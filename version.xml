@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>3.8.0</version>
-    <url>https://github.com/Dimo3000/WeighCoilDDPub/releases/download/3.8.0/WieghInstallClient.exe</url>
-    <changelog>3.8.0 - испрвление зависших паллет</changelog>
+    <version>3.8.1</version>
+    <url>https://github.com/Dimo3000/WeighCoilDDPub/releases/download/3.8.1/WieghInstallClient.exe</url>
+    <changelog>3.8.1 - 1 катушка - 1 этикетка</changelog>
     <mandatory>false</mandatory>
 </item>
 
