@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>3.8.4</version>
-    <url>https://github.com/Dimo3000/WeighCoilDDPub/releases/download/3.8.4/WieghInstallClient.exe</url>
-    <changelog>3.8.4 - работа с весами и кроликом в потоке</changelog>
+    <version>3.8.5</version>
+    <url>https://github.com/Dimo3000/WeighCoilDDPub/releases/download/3.8.5/WieghInstallClient.exe</url>
+    <changelog>3.8.5 - работа с весами и кроликом в потоке</changelog>
     <mandatory>false</mandatory>
 </item>
 
