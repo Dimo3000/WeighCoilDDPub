@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>3.8.9</version>
-    <url>https://github.com/Dimo3000/WeighCoilDDPub/releases/download/3.8.9/WieghInstallClient.exe</url>
-    <changelog>3.8.9 - Резка - защита от не смены. Быстрые переходы к частым заказам. Открытие заказов автоматом.</changelog>
+    <version>3.9.0</version>
+    <url>https://github.com/Dimo3000/WeighCoilDDPub/releases/download/3.9.0/WieghInstallClient.exe</url>
+    <changelog>3.9.0 - Доработаны функции потоков в резке и автовыбор линии в смене</changelog>
     <mandatory>false</mandatory>
 </item>
 
